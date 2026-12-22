@@ -1,0 +1,10 @@
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.40.0
+numpy>=1.24.0
+scipy>=1.10.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+pycocotools>=2.0.7
+sympy>=1.12
+matplotlib>=3.7.0
